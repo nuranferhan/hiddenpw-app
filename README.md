@@ -2,7 +2,6 @@
 
 <div align="center">
  <img src="https://img.shields.io/badge/HiddenPW-Flutter%20Security-2196F3?style=for-the-badge" alt="HiddenPW" />
- <img src="https://img.shields.io/badge/License-MIT-06B6D4?style=for-the-badge" alt="License" />
  <img src="https://img.shields.io/badge/Flutter-3.16+-02569B?style=for-the-badge&logo=flutter" alt="Flutter" />
  <img src="https://img.shields.io/badge/Security-AES--256-FF5722?style=for-the-badge&logo=security" alt="AES-256" />
 </div>
@@ -267,6 +266,13 @@ HiddenPW represents a comprehensive demonstration of modern mobile security deve
 
 The application demonstrates mastery of cross platform development, cryptographic implementation, biometric authentication and offline first architecture principles. Through its security focused design and comprehensive feature set, HiddenPW establishes itself as a professional-grade password management solution suitable for both individual users and enterprise environments.
 
+## License
+
+Copyright (c) 2026 Nuran Ferhan Kasap. All rights reserved.
+
+No permission is granted to use, copy, modify or distribute this code without written permission.
+
+Third-party components remain under their own licenses.
 ---
 
 **Technology Stack:** Flutter • Dart • SQLite • Custom AES-256-CBC • PBKDF2 • Biometric Authentication • Cross Platform Desktop Integration
