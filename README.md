@@ -273,6 +273,7 @@ Copyright (c) 2026 Nuran Ferhan Kasap. All rights reserved.
 No permission is granted to use, copy, modify or distribute this code without written permission.
 
 Third-party components remain under their own licenses.
+
 ---
 
 **Technology Stack:** Flutter • Dart • SQLite • Custom AES-256-CBC • PBKDF2 • Biometric Authentication • Cross Platform Desktop Integration
